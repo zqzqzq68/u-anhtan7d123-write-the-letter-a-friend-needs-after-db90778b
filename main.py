@@ -31,13 +31,13 @@ LETTER = (
 
 
 def main() -> int:
-    """Print the letter and check it against the character cap."""
+    """Check the letter against the character cap, then print it."""
     length = len(LETTER)
-    print(LETTER)
-    print(f"[{length}/{MAX_CHARS} characters]", file=sys.stderr)
     if length > MAX_CHARS:
         print("error: letter exceeds the 700-character cap", file=sys.stderr)
         return 1
+    print(LETTER)
+    print(f"[{length}/{MAX_CHARS} characters]", file=sys.stderr)
     return 0
 
 
